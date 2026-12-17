@@ -1,0 +1,11 @@
+[+] Laboratory login succeeded; session secrets are not displayed.
+[+] Original settings read: {'SysLog': 'false', 'IPAddress': ''}
+[+] Captured request was accepted and confirmed once.
+[+] Settings reset before replay.
+[REPLAY] No new login, no re-authentication, no HMAC recalculation:
+         resending the original HNAP_AUTH, ts, uid, SOAPAction, and body.
+[VULNERABLE] The identical HNAP_AUTH, timestamp, uid, SOAPAction,
+             and SOAP body re-executed SetSysLogSettings.
+             Read-back confirmed SysLog=true, IPAddress=10.10.10.10.
+[+] Original syslog settings restored and verified.
+[+] No reboot, long-window probe, or persistent payload was used.
